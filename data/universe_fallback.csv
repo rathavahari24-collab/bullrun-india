@@ -1,0 +1,101 @@
+symbol,name,sector
+TCS,TCS,Information Technology
+INFY,Infosys,Information Technology
+WIPRO,Wipro,Information Technology
+HCLTECH,HCL Technologies,Information Technology
+TECHM,Tech Mahindra,Information Technology
+LTIM,LTIMindtree,Information Technology
+PERSISTENT,Persistent Systems,Information Technology
+COFORGE,Coforge,Information Technology
+HDFCBANK,HDFC Bank,Information Technology
+ICICIBANK,ICICI Bank,Information Technology
+SBIN,State Bank of India,Information Technology
+KOTAKBANK,Kotak Mahindra Bank,Information Technology
+AXISBANK,Axis Bank,Information Technology
+INDUSINDBK,IndusInd Bank,Information Technology
+BANKBARODA,Bank of Baroda,Information Technology
+PNB,Punjab National Bank,Information Technology
+CANBK,Canara Bank,Information Technology
+IDFCFIRSTB,IDFC First Bank,Information Technology
+FEDERALBNK,Federal Bank,Information Technology
+BAJFINANCE,Bajaj Finance,Information Technology
+BAJAJFINSV,Bajaj Finserv,Information Technology
+HDFCLIFE,HDFC Life,Information Technology
+SBILIFE,SBI Life,Information Technology
+ICICIGI,ICICI Lombard,Information Technology
+ICICIPRULI,ICICI Prudential Life,Information Technology
+CHOLAFIN,Cholamandalam Investment,Information Technology
+SHRIRAMFIN,Shriram Finance,Information Technology
+MUTHOOTFIN,Muthoot Finance,Information Technology
+PFC,Power Finance Corp,Information Technology
+RECLTD,REC Ltd,Information Technology
+LICI,LIC of India,Information Technology
+JIOFIN,Jio Financial Services,Information Technology
+RELIANCE,Reliance Industries,Information Technology
+ONGC,ONGC,Information Technology
+IOC,Indian Oil,Information Technology
+BPCL,BPCL,Information Technology
+GAIL,GAIL,Information Technology
+COALINDIA,Coal India,Information Technology
+NTPC,NTPC,Information Technology
+POWERGRID,Power Grid,Information Technology
+ADANIGREEN,Adani Green Energy,Information Technology
+ADANIPOWER,Adani Power,Information Technology
+TATAPOWER,Tata Power,Information Technology
+ADANIENT,Adani Enterprises,Information Technology
+ADANIPORTS,Adani Ports,Information Technology
+HINDPETRO,HPCL,Information Technology
+MARUTI,Maruti Suzuki,Automobile
+M&M,Mahindra & Mahindra,Automobile
+BAJAJ-AUTO,Bajaj Auto,Automobile
+EICHERMOT,Eicher Motors,Automobile
+HEROMOTOCO,Hero MotoCorp,Automobile
+TVSMOTOR,TVS Motor,Automobile
+ASHOKLEY,Ashok Leyland,Automobile
+MOTHERSON,Samvardhana Motherson,Automobile
+BOSCHLTD,Bosch,Automobile
+HINDUNILVR,Hindustan Unilever,FMCG
+ITC,ITC,FMCG
+NESTLEIND,Nestle India,FMCG
+BRITANNIA,Britannia,FMCG
+DABUR,Dabur,FMCG
+GODREJCP,Godrej Consumer,FMCG
+TATACONSUM,Tata Consumer Products,FMCG
+MARICO,Marico,FMCG
+COLPAL,Colgate-Palmolive India,FMCG
+VBL,Varun Beverages,FMCG
+SUNPHARMA,Sun Pharma,Healthcare
+DRREDDY,Dr Reddy's,Healthcare
+CIPLA,Cipla,Healthcare
+DIVISLAB,Divi's Laboratories,Healthcare
+LUPIN,Lupin,Healthcare
+TORNTPHARM,Torrent Pharma,Healthcare
+AUROPHARMA,Aurobindo Pharma,Healthcare
+ZYDUSLIFE,Zydus Lifesciences,Healthcare
+APOLLOHOSP,Apollo Hospitals,Healthcare
+MAXHEALTH,Max Healthcare,Healthcare
+TATASTEEL,Tata Steel,Metals & Mining
+JSWSTEEL,JSW Steel,Metals & Mining
+HINDALCO,Hindalco,Metals & Mining
+VEDL,Vedanta,Metals & Mining
+JINDALSTEL,Jindal Steel & Power,Metals & Mining
+ULTRACEMCO,UltraTech Cement,Metals & Mining
+GRASIM,Grasim,Metals & Mining
+AMBUJACEM,Ambuja Cements,Metals & Mining
+SHREECEM,Shree Cement,Metals & Mining
+LT,Larsen & Toubro,Metals & Mining
+DLF,DLF,Metals & Mining
+GODREJPROP,Godrej Properties,Metals & Mining
+TITAN,Titan,Consumer & Industrials
+ASIANPAINT,Asian Paints,Consumer & Industrials
+PIDILITIND,Pidilite,Consumer & Industrials
+HAVELLS,Havells,Consumer & Industrials
+TRENT,Trent,Consumer & Industrials
+DMART,Avenue Supermarts (DMart),Consumer & Industrials
+BHARTIARTL,Bharti Airtel,Consumer & Industrials
+SIEMENS,Siemens,Consumer & Industrials
+ABB,ABB India,Consumer & Industrials
+HAL,Hindustan Aeronautics,Consumer & Industrials
+BEL,Bharat Electronics,Consumer & Industrials
+INDIGO,InterGlobe Aviation (IndiGo),Consumer & Industrials
+IRCTC,IRCTC,Consumer & Industrials
